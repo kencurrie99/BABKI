@@ -1,0 +1,2 @@
+# Captured leads are written here (leads.json) at runtime.
+# The JSON files are gitignored so customer data is never committed.
